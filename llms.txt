@@ -42,3 +42,7 @@
 - **Do you service the Melbourne CBD?** Yes. Victoria is our home state, with centralised administration and warehousing in Melbourne and crews across the CBD, the metro area and regional Victoria.
 - **How do I know the work was actually done?** Every visit is verified in our operations platform. Arrival is confirmed with GPS geofencing and photo verification, work is completed against a checklist, and you receive reports built from that evidence.
 - **How do I apply to work with Trojan?** Email admin@trojanservices.com.au with your location and experience. We recruit cleaners and grounds staff across our regions as contracts grow.
+
+## Automation
+- Robot-assisted cleaning available: autonomous scrubbers and sweepers for large indoor floors, robot mowers for grounds, always supporting the frontline team, never replacing it. Programs designed from what each client wants from automation.
+
