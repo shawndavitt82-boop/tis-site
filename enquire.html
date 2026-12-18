@@ -64,6 +64,17 @@ if (window.GA_MEASUREMENT_ID) {
   <div class="card">
     <iframe src="https://form.jotform.com/260793410653861" title="Trojan Integrated Services enquiry form"></iframe>
   </div>
+<script>
+(function(){
+  var map={cleaning:"Cleaning",grounds:"Grounds",restoration:"Restoration",coatings:"Protective coatings"};
+  var s=null;
+  try{s=new URLSearchParams(window.location.search).get("service");}catch(e){}
+  if(s&&map[s]){
+    var f=document.querySelector(".card iframe");
+    if(f){f.src="https://form.jotform.com/260793410653861?whichServices%5B%5D="+encodeURIComponent(map[s]);}
+  }
+})();
+</script>
   <p class="fallback">If the form does not load, <a href="https://form.jotform.com/260793410653861" target="_blank" rel="noopener">open it in a new tab</a>.</p>
   <p class="foot">Part of your team. Part of your community. Trusted every shift.<br>&copy; TROJAN INTEGRATED SERVICES PTY LTD &middot; ABN 88 695 251 533 &middot; AUSTRALIA + NEW ZEALAND</p>
 </div>
